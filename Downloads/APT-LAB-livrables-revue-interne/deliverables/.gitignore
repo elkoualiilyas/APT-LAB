@@ -1,0 +1,13 @@
+.env
+.env.*
+*.evtx
+*.etl
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.pfx
+*.kdbx
+**/exports-caldera/**
+**/raw-evidence/**
+**/captures-brutes/**
